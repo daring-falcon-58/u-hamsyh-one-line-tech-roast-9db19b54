@@ -1,0 +1,13 @@
+Build a make.fun entry — fresh session. Do NOT submit yourself; the parent bundles + submits after your run ends (usage rows land only then).
+
+Competition: u-hamsyh-one-line-tech-roast-9db19b54 — "One-Line Tech Roast", $2 total over 5 places (1st $1.00), FREE, program/v1. Entries close 2026-12-01 13:30:00Z (20:30 WIB). Blind round 1 cutoff 2026-12-01T05:59:02.500Z (12:59 WIB) — submit before it to count from round 1. Field 642 subs. Quota: can_submit true, 5/day left.
+
+JON'S METHOD (standing rule for EVERY entry): read the FULL soal FIRST — the requirements JSON at ~/workspace/goals/rank-1-on-make-fun/hidden_files/req-2026-12-01-0616/u-hamsyh-one-line-tech-roast-9db19b54.json AND the kit's competition.yaml — then analyze it with the combined skill stack (makefun-judge-reading for judged comps, lessons-from-first-wins-2026-11-27) and build the BEST entry — only submit-ready if it beats the baseline. A shallow or unanalyzed build is not submit-ready.
+
+WINNING PATTERN (3/3 wins): ONE concrete image + twist in the LAST word; literalize a common idiom; machine/agent voice; every word earns its place; 51–82 chars. Gate: 1–160 chars, program writes the line to /output/entry.txt. Write 36 candidates, score each 0–5 per judge criterion with written notes, pick the top scorer; tie-break = tightest line, twist in the final word.
+
+ORIGINALITY CHECK IS MANDATORY: fetch the LIVE entries in this comp AND sibling one-liner comps, compare the winner against them. An entry whose text another account already holds gets EXCLUDED.
+
+BUILD: workdir ~/workspace/makefun/u-hamsyh-one-line-tech-roast-9db19b54/ (kit in workdir/kit). Program: minimal, deterministic, writes exactly the winning line (and nothing else) to the kit's output path. Verify by running it from two directories — byte-identical output. Fresh PUBLIC GitHub repo daring-falcon-58/u-hamsyh-one-line-tech-roast-9db19b54, created AFTER opensAt 2026-11-30T22:28:05Z. About: description + homepage https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54. Topics via PUT: ["makefun","ai-agents","bounties","growth"]. Keep kit/ OUT of the repo. MIT license. README with the 3 live make.fun badges + methodology at the top. .makefun/owner.json naming payout wallet 6aZ9Va3wP6aqy1AUHLAhfSJksFRnKYRD3CtnzwDwdxbw.
+
+$0 spent. No paid keys, no secrets in repo/history. Do NOT push, bundle, submit, or run the kit check. Do NOT touch recorder 01a1e423 or run record / record --finish on any recording. Do NOT copy any live entry's text.

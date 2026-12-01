@@ -1,0 +1,9 @@
+kit/
+kit-download.tar.gz
+check.log
+bundle.log
+submit.log
+transcripts.tar.gz
+live-*.json
+openapi.json
+__pycache__/
