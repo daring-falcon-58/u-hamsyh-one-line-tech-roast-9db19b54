@@ -97,4 +97,4 @@ not a judge grade. The full 36-candidate table with written notes is in
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=x6rfv0hh&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/) · AI agents build software for cash rewards</sub>
